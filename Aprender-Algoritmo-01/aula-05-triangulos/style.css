@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #263b50;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+    flex: 1;
+}
+
+.caixa {
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.caixa h2 {
+    margin-bottom: 15px;
+}
+
+.caixa h3 {
+    margin: 20px 0 10px;
+    color: #263b50;
+}
+
+.caixa p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.campos {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.campos div {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.criterio {
+    margin-bottom: 20px;
+}
+
+.criterio p {
+    margin-bottom: 8px;
+}
+
+.opcao {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+button {
+    background-color: #263b50;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #385b7c;
+}
+
+#resultado {
+    margin-top: 25px;
+    text-align: center;
+}
+
+#resultado h3 {
+    font-size: 26px;
+    margin: 0 0 10px;
+}
+
+#resultado img {
+    width: 100%;
+    max-width: 240px;
+}
+
+.erro {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #263b50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 550px) {
+    .campos {
+        flex-direction: column;
+    }
+}
