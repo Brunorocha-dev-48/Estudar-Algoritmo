@@ -1,21 +1,9 @@
-# Estudos de Algoritmos
+Estudar Algoritmos
 
-Repositório onde eu guardo meus códigos e atividades de algoritmos, organizados por capítulo. Estou aprendendo, então vai ter bastante coisa simples e experimental. 🚀
+Este repositório reúne exercícios e exemplos práticos desenvolvidos durante meus estudos de algoritmos e lógica de programação.
 
-## Atividades
+O objetivo é praticar e compreender os conceitos fundamentais da programação por meio de pequenos projetos e códigos, organizados de acordo com os conteúdos estudados em cada lição.
 
-### Capítulo 01
-- [`ola_mundo.js`](capitulo-01/ola_mundo.js): Olá, Mundo com `console.log` (JavaScript)
-- [`bem_vindo.html`](capitulo-01/bem_vindo.html): título centralizado e `prompt` pedindo o nome (HTML + JavaScript)
+Os exemplos utilizam HTML, CSS e JavaScript, explorando estruturas condicionais, estruturas de repetição, variáveis, operadores, funções, cálculos e outros conceitos importantes para o desenvolvimento da lógica de programação.
 
-## Linguagens usadas
-
-- JavaScript
-- HTML
-- CSS
-
-## Como usar
-
-1. Abra a pasta do capítulo.
-2. Clique no arquivo que quiser ver.
-3. Para rodar: arquivos `.js` no console do navegador (F12) ou com Node.js, e arquivos `.html` abrindo no navegador.
+O repositório será atualizado continuamente, acompanhando minha evolução nos estudos e a aplicação prática dos conhecimentos adquiridos.
