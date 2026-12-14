@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Triângulos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Calculadora de Triângulos</h1>
+        <p>Digite as medidas dos três lados e descubra o tipo do triângulo.</p>
+    </header>
+
+    <main>
+
+        <section class="caixa">
+            <h2>Como usar</h2>
+            <p>
+                <strong>1.</strong> Digite o tamanho dos três lados do triângulo, um em cada campo.
+                A ordem não importa.
+            </p>
+            <p>
+                <strong>2.</strong> Escolha como quer classificar: pelos <strong>lados</strong>
+                ou pelos <strong>ângulos</strong>.
+            </p>
+            <p>
+                <strong>3.</strong> Clique em "Calcular". O tipo do triângulo aparece com a imagem.
+            </p>
+        </section>
+
+        <section class="caixa">
+            <h2>Calculadora</h2>
+
+            <div class="campos">
+                <div>
+                    <label for="lado1">Lado 1</label>
+                    <input type="number" id="lado1" min="0" step="any" placeholder="Ex.: 3">
+                </div>
+
+                <div>
+                    <label for="lado2">Lado 2</label>
+                    <input type="number" id="lado2" min="0" step="any" placeholder="Ex.: 4">
+                </div>
+
+                <div>
+                    <label for="lado3">Lado 3</label>
+                    <input type="number" id="lado3" min="0" step="any" placeholder="Ex.: 5">
+                </div>
+            </div>
+
+            <div class="criterio">
+                <p><strong>Classificar por:</strong></p>
+                <label class="opcao">
+                    <input type="radio" name="criterio" value="lados" checked>
+                    Lados
+                </label>
+                <label class="opcao">
+                    <input type="radio" name="criterio" value="angulos">
+                    Ângulos
+                </label>
+            </div>
+
+            <button onclick="calcularTriangulo()">Calcular</button>
+
+            <div id="resultado"></div>
+        </section>
+
+        <section class="caixa explicacao">
+            <h2>Os tipos de triângulo</h2>
+
+            <p>
+                Todo triângulo pode ser classificado de duas formas: pelo tamanho dos
+                <strong>lados</strong> e pela abertura dos <strong>ângulos</strong>.
+                São 3 tipos em cada forma, totalizando 6 tipos.
+            </p>
+
+            <h3>Pelos lados</h3>
+
+            <p>
+                <strong>Equilátero:</strong> os três lados têm a mesma medida.
+                Exemplo: 5, 5 e 5.
+            </p>
+            <p>
+                <strong>Isósceles:</strong> dois lados têm a mesma medida e o terceiro é diferente.
+                Exemplo: 5, 5 e 8.
+            </p>
+            <p>
+                <strong>Escaleno:</strong> os três lados têm medidas diferentes.
+                Exemplo: 3, 4 e 6.
+            </p>
+
+            <h3>Pelos ângulos</h3>
+
+            <p>
+                <strong>Acutângulo:</strong> os três ângulos são menores que 90°.
+                Exemplo: 5, 5 e 5.
+            </p>
+            <p>
+                <strong>Retângulo:</strong> tem um ângulo de exatamente 90°.
+                Exemplo: 3, 4 e 5.
+            </p>
+            <p>
+                <strong>Obtusângulo:</strong> tem um ângulo maior que 90°.
+                Exemplo: 5, 5 e 8.
+            </p>
+
+            <h3>Importante</h3>
+
+            <p>
+                Um mesmo triângulo é dos dois grupos ao mesmo tempo. Por exemplo, 5, 5 e 8 é
+                isósceles (pelos lados) e obtusângulo (pelos ângulos). Por isso você escolhe
+                qual classificação quer ver.
+            </p>
+            <p>
+                Nem todas as medidas formam um triângulo. O maior lado precisa ser menor
+                que a soma dos outros dois. Por exemplo, 1, 2 e 10 não formam um triângulo.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Calculadora de Triângulos - HTML, CSS e JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
