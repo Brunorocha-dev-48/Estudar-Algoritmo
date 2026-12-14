@@ -1,0 +1,4 @@
+CALCULADORA DE TRIANGULOS
+ 
+Link para usar a calculadora:
+https://brunorocha-dev-48.github.io/Estudar-Algoritmo/Aprender-Algoritmo-01/aula-05-triangulos/
