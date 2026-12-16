@@ -1,1 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Bem-vindo</title>
+</head>
+<body>
+  <h1 style="text-align: center;">Seja Bem-vindo!</h1>
+  <p id="saudacao" style="text-align: center;"></p>
 
+  <script>
+    const nome = prompt("Qual é o seu nome?");
+    document.getElementById("saudacao").textContent = "Olá, " + nome + "!";
+  </script>
+</body>
+</html>
