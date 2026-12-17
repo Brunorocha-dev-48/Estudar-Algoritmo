@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Condicional Composta</title>
+</head>
+<body>
+  <h2>Cálculo do Valor de R</h2>
+  <p id="resultado"></p>
+
+  <script>
+    let a = Number(prompt("Digite o Valor A: "));
+    let b = Number(prompt("Digite o Valor B: "));
+
+    let x = a + b;
+    let r;
+
+    if (x >= 15) { r = x + 8; }
+    else { r = x - 4; }
+
+    document.getElementById("resultado").innerText = "O Resultado de R é: " + r;
+  </script>
+</body>
+</html>
