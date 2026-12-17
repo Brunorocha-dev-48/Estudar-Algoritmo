@@ -1,1 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Condicional Simples</title>
+</head>
+<body>
 
+    <h2>Verificação de Idade</h2>
+    <p id="resultado"></p>
+
+    <script>
+        let idade = Number(prompt("Digite sua idade:"));
+
+        if (idade >= 18) {
+            document.getElementById("resultado").innerText = "Você é maior de idade!";
+        }
+    </script>
+
+</body>
+</html>
