@@ -1,1 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Decisão Sequencial</title>
+</head>
+<body>
 
+    <h2>Resultado da Compra</h2>
+    <p id="resultado"></p>
+
+    <script>
+        let compra = Number(prompt("Digite o valor da compra:"));
+        let desconto = 0;
+        let frete;
+
+        // Primeira decisão
+        if (compra >= 100) {
+            desconto = compra * 0.10;
+        }
+
+        let valorFinal = compra - desconto;
+
+        // Segunda decisão
+        if (valorFinal >= 80) {
+            frete = 0;
+        } else {
+            frete = 15;
+        }
+
+        let total = valorFinal + frete;
+
+        document.getElementById("resultado").innerText =
+            "Valor da compra: R$ " + compra.toFixed(2) +
+            "\nDesconto: R$ " + desconto.toFixed(2) +
+            "\nFrete: R$ " + frete.toFixed(2) +
+            "\nTotal a pagar: R$ " + total.toFixed(2);
+
+    </script>
+
+</body>
+</html>
