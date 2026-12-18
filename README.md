@@ -12,6 +12,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 
 | Aula | Tema |
 |------|------|
+| 01 | Conceitos de Algoritmo |
 | 06 | Tomada de decisão sequencial |
 | 07 | Tomada de decisão aninhada |
 
