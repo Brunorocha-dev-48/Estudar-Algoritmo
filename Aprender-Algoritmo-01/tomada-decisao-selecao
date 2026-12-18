@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Decisão por Seleção</title>
+</head>
+<body>
+
+    <h2>Calculadora com Switch</h2>
+    <p id="resultado"></p>
+
+    <script>
+        let numero1 = Number(prompt("Digite o primeiro número:"));
+        let operacao = prompt("Digite a operação (+, -, *, /):");
+        let numero2 = Number(prompt("Digite o segundo número:"));
+        let resultado;
+
+        // Decisão por seleção
+        switch (operacao) {
+
+            case "+":
+                resultado = numero1 + numero2;
+                break;
+
+            case "-":
+                resultado = numero1 - numero2;
+                break;
+
+            case "*":
+                resultado = numero1 * numero2;
+                break;
+
+            case "/":
+                resultado = numero1 / numero2;
+                break;
+
+            default:
+                resultado = "Operação inválida";
+        }
+
+        document.getElementById("resultado").innerText =
+            "Número 1: " + numero1 +
+            "\nOperação: " + operacao +
+            "\nNúmero 2: " + numero2 +
+            "\nResultado: " + resultado;
+
+    </script>
+
+</body>
+</html>
