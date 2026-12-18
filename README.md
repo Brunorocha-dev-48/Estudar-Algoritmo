@@ -19,6 +19,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 05 | Condicional Composto |
 | 06 | Tomada de decisão sequencial |
 | 07 | Tomada de decisão aninhada |
+| 08 | Tomada de decisão por seleção |
 
 ## Organização das pastas
 
@@ -29,5 +30,5 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 ## Como executar os exemplos
 
 1. Baixe o arquivo `.html` da aula desejada (botão **Download raw file**);
-2. Abra o arquivo no navegador (Chrome, Edge ou Firefox);
+2. Abra o arquivo no navegador (Chrome, Edge, Brave ou Firefox);
 3. Digite os valores solicitados e veja o resultado na página.
