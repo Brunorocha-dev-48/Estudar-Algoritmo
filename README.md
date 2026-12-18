@@ -16,6 +16,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 02 | Funções matemáticas |
 | 03 | Introdução HTML, CSS e JavaScript |
 | 04 | Condicional Simples |
+| 05 | Condicional Composto |
 | 06 | Tomada de decisão sequencial |
 | 07 | Tomada de decisão aninhada |
 
