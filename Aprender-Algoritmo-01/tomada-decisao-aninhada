@@ -1,1 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Decisão Aninhada</title>
+</head>
+<body>
 
+    <h2>Situação do Aluno</h2>
+    <p id="resultado"></p>
+
+    <script>
+        let frequencia = Number(prompt("Digite a frequência (%):"));
+        let media = Number(prompt("Digite a média final:"));
+        let situacao;
+
+        // Decisão externa
+        if (frequencia >= 75) {
+
+            // Decisão interna
+            if (media >= 7) {
+                situacao = "Aprovado";
+            } else if (media >= 5) {
+                situacao = "Recuperação";
+            } else {
+                situacao = "Reprovado por nota";
+            }
+
+        } else {
+            situacao = "Reprovado por falta";
+        }
+
+        document.getElementById("resultado").innerText =
+            "Frequência: " + frequencia + "%" +
+            "\nMédia: " + media +
+            "\nSituação: " + situacao;
+
+    </script>
+
+</body>
+</html>
