@@ -20,6 +20,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 06 | Tomada de decisão sequencial |
 | 07 | Tomada de decisão aninhada |
 | 08 | Tomada de decisão por seleção |
+| 09 | Programa em Html, CSS e JvaScript de reserva de assento usando operação lógico And |
 
 ## Organização das pastas
 
