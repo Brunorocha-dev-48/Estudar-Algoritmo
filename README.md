@@ -21,6 +21,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 07 | Tomada de decisão aninhada |
 | 08 | Tomada de decisão por seleção |
 | 09 | Programa em Html, CSS e JvaScript de reserva de assento usando operação lógico And |
+| 10 | Programa em Html, CSS e JvaScript de cupon de desconto de Loja usando operação lógico or |
 
 ## Organização das pastas
 
