@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Loja Virtual</title>
+</head>
+<body>
+
+    <h2>Loja Virtual</h2>
+
+    <p>Você possui cadastro na loja?</p>
+
+    <select id="cadastrado">
+        <option value="true">Sim</option>
+        <option value="false">Não</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="verificarCompra()">Finalizar Compra</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function verificarCompra() {
+
+            let cadastrado = document.getElementById("cadastrado").value;
+
+            if (cadastrado == "true") {
+                document.getElementById("resultado").innerText = "Compra realizada com sucesso!";
+            } else {
+                document.getElementById("resultado").innerText = "Compra bloqueada! Você precisa se cadastrar.";
+            }
+
+        }
+    </script>
+
+</body>
+</html>
