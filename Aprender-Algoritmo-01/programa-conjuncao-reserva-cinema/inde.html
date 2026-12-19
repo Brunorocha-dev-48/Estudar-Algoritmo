@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Reserva de Cinema</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Reserva de Cinema</h2>
+
+        <p>O assento está disponível?</p>
+
+        <select id="assento">
+            <option value="true">Sim</option>
+            <option value="false">Não</option>
+        </select>
+
+        <p>O pagamento foi aprovado?</p>
+
+        <select id="pagamento">
+            <option value="true">Sim</option>
+            <option value="false">Não</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="verificarReserva()">Verificar Reserva</button>
+
+        <p id="resultado"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
