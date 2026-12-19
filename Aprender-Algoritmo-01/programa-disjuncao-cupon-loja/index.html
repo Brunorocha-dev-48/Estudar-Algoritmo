@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desconto da Loja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Desconto da Loja</h2>
+
+        <p>O cliente possui cupom promocional?</p>
+
+        <select id="cupom">
+            <option value="true">Sim</option>
+            <option value="false">Não</option>
+        </select>
+
+        <p>O cliente é VIP?</p>
+
+        <select id="clienteVip">
+            <option value="true">Sim</option>
+            <option value="false">Não</option>
+        </select>
+
+        <button onclick="verificarDesconto()">
+            Verificar Desconto
+        </button>
+
+        <p id="resultado"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
