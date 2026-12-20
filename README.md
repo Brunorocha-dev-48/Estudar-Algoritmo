@@ -27,9 +27,9 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 
 ## Organização das pastas
 
-- **Código:** arquivos HTML com os programas de cada aula;
+- **Código:** arquivos HTML com os programas de cada tópico;
 - **fluxogramas:** fluxogramas dos programas, em PDF;
-- **slides:** slides utilizados nas aulas.
+- **slides:** slides utilizados nos Estudos.
 
 ## Como executar os exemplos
 
