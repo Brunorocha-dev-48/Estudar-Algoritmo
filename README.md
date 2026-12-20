@@ -10,7 +10,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 
 ## Conteúdo
 
-| Aula | Tema |
+| Estudo | Tema |
 |------|------|
 | 01 | Conceitos de Algoritmo |
 | 02 | Funções matemáticas |
@@ -20,10 +20,10 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 06 | Tomada de decisão sequencial |
 | 07 | Tomada de decisão aninhada |
 | 08 | Tomada de decisão por seleção |
-| 09 | Programa em Html, CSS e JvaScript de reserva de assento usando operação lógico And |
-| 10 | Programa em Html, CSS e JvaScript de cupon de desconto de Loja usando operação lógico or |
-| 11 | Programa em Html, CSS e JavaScript de loja virtual usando Not |
-| 12 | Programa simulando um interruptor de luz com a lógica de XOR |
+| 09 | Operador lógico And (&&) |
+| 10 | Operador lógico or ( || ) |
+| 11 | Loja virtual usando operador lógico Not |
+| 12 | Interruptor de luz com a lógica de XOR |
 
 ## Organização das pastas
 
