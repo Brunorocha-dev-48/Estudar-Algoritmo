@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Empréstimo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Análise de Empréstimo</h2>
+
+        <p>Renda mensal (R$):</p>
+        <input type="number" id="renda" placeholder="Ex.: 3000">
+
+        <p>O cliente está com o nome limpo?</p>
+        <select id="nomeLimpo">
+            <option value="true">Sim</option>
+            <option value="false">Não</option>
+        </select>
+
+        <p>O cliente possui fiador?</p>
+        <select id="fiador">
+            <option value="true">Sim</option>
+            <option value="false">Não</option>
+        </select>
+
+        <br>
+
+        <button onclick="analisarEmprestimo()">Analisar Empréstimo</button>
+
+        <p id="resultado"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
