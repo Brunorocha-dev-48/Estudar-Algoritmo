@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interruptor de Escada</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Interruptor de Escada</h2>
+
+        <p>Chave 1:</p>
+        <select id="chave1">
+            <option value="true">Ligada</option>
+            <option value="false">Desligada</option>
+        </select>
+
+        <p>Chave 2:</p>
+        <select id="chave2">
+            <option value="true">Ligada</option>
+            <option value="false">Desligada</option>
+        </select>
+
+        <br>
+
+        <button onclick="verificarLuz()">Verificar Luz</button>
+
+        <br>
+
+        <img id="lampada" src="lampada-apagada.png" alt="Lâmpada">
+
+        <p id="resultado"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
