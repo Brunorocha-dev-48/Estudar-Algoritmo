@@ -24,6 +24,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 10 | Operador lógico or ( || ) |
 | 11 | Loja virtual usando operador lógico Not |
 | 12 | Interruptor de luz com a lógica de XOR |
+| 13 | Programa simulando aprovação de empréstimo |
 
 ## Organização das pastas
 
