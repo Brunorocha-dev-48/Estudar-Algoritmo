@@ -26,6 +26,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 12 | Interruptor de luz com a lógica de XOR |
 | 13 | Programa simulando aprovação de empréstimo |
 | 14 | Conceitos de laços e pré-teste com condicional Verdadeira |
+| 15 | Laço pré-teste com condicional Falso |
 
 ## Organização das pastas
 
