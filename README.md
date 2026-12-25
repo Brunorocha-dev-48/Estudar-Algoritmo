@@ -28,6 +28,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 14 | Conceitos de laços e pré-teste com condicional Verdadeira |
 | 15 | Laço pré-teste com condicional Falso |
 | 16 | Laço pós-teste com condicional Falso |
+| 17 | Laço pós-teste com condicional Verdadeiro |
 
 ## Organização das pastas
 
