@@ -29,6 +29,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 15 | Laço pré-teste com condicional Falso |
 | 16 | Laço pós-teste com condicional Falso |
 | 17 | Laço pós-teste com condicional Verdadeiro |
+| 18 | Laço Condicional Seletivo com Média de Notas |
 
 ## Organização das pastas
 
