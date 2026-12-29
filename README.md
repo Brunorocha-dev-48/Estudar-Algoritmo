@@ -30,6 +30,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 16 | Laço pós-teste com condicional Falso |
 | 17 | Laço pós-teste com condicional Verdadeiro |
 | 18 | Laço Condicional Seletivo com Média de Notas |
+| 19 | Array com JavaScript, Mochila-RPG |
 
 ## Organização das pastas
 
