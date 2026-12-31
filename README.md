@@ -31,6 +31,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 | 17 | Laço pós-teste com condicional Verdadeiro |
 | 18 | Laço Condicional Seletivo com Média de Notas |
 | 19 | Array com JavaScript, Mochila-RPG |
+| 20 | Array com JavaScript, propriedade denso e esparso |
 
 ## Organização das pastas
 
@@ -43,3 +44,7 @@ O repositório será atualizado continuamente, acompanhando minha evolução nos
 1. Baixe o arquivo `.html` da aula desejada (botão **Download raw file**);
 2. Abra o arquivo no navegador (Chrome, Edge, Brave ou Firefox);
 3. Digite os valores solicitados e veja o resultado na página.
+
+## Observações
+
+1. No estudo 20 não tem o fluxograma
